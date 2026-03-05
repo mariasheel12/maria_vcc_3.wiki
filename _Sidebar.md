@@ -6,4 +6,4 @@
 •⁠  ⁠[Usage](Usage)
 •⁠  ⁠[Contributing](Contributing)
 •⁠  ⁠[Credits](Credits)
-•⁠  [⁠License](https://github.com/yourusername/yourrepo/blob/main/LICENSE)
+•⁠  [⁠License](https://github.com/mariasheel12/maria_vcc_3/blob/main/LICENSE)
